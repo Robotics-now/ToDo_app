@@ -1,0 +1,8 @@
+{
+    "app_name": "ToDo_app",
+    "theme": "DarkBlue3",
+    "enter_str": "Type your todo here",
+    "time_format": "%A, %B %e, %Y  %I:%M:%S %p",
+    "error_text": "Please select an item first",
+    "error_text2": "Please add a todo item first..."
+}

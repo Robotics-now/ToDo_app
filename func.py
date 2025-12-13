@@ -21,4 +21,7 @@ def r_wFromFile(mode = "r", todos=[]):
 
 
 if __name__ == "__main__":
-    print("No Error\n run main.py to use the To-Do application.")
+    pr = "No Error\n run cli.py or gui.py to\
+    use the To-Do application.".replace('    ', ' ')
+
+    print(pr)
