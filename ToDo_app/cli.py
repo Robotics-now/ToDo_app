@@ -6,10 +6,10 @@ print(f'It is {time}')
 
 while True:
     user_action = input("Enter show, add, edit, complete or exit ->")
-    user_action = user_actio.strip()
+    user_action = user_action.strip()
         
     if user_action.startswith("add"):
-        todo = user_actio[4:] + '\n'
+        todo = user_action[4:] + '\n'
                     
         todos = r_wFromFile("r")
         todos.append(todo)
@@ -24,7 +24,7 @@ while True:
     elif user_action.startswith("edit"):
         
         try:
-            numer_todo_item = int(user_actio[5:])
+            numer_todo_item = int(user_action[5:])
             numer_todo_item -= 1
             
             todos = r_wFromFile("r")
@@ -47,7 +47,7 @@ while True:
     elif user_action.startswith("complete") or user_action.startswith("done"):
         
         try:
-            number_todo_item = int(user_actio[9:])
+            number_todo_item = int(user_action[9:])
             number_todo_item -= 1
             
             todos = r_wFromFile("r")
